@@ -51,6 +51,7 @@ A full-stack electronics store built with React and TypeScript. Shoppers can bro
 | Testing       | Vitest, Testing Library, Playwright                    |
 | Tooling       | ESLint, Prettier                                       |
 | Hosting       | Netlify (frontend), Render (backend)                   |
+| Analytics     | Umami Cloud (cookie-free, live site only)              |
 
 ## Project structure
 
